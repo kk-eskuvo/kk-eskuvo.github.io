@@ -50,7 +50,7 @@ const translations = {
     cd_hours: "ÓRA",
     cd_minutes: "PERC",
     cd_seconds: "MÁSODPERC",
-    aji: "Tárgyi dologra nincs szükségünk, hisz megvan már mindenünk, de ha gondolsz ránk, egy kis borítékot hálásan köszönünk.",
+    aji: "Tárgyi dologra nincs szükségünk, hisz megvan már mindenünk, de ha gondoltok ránk, egy kis borítékot hálásan köszönünk.",
     elerhet: "ELÉRHETŐSÉGÜNK:",
     menya: "Menyasszony",
     voleg: "Vőlegény",
